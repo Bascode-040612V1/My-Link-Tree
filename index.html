@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshuas Pavia Basco's link tree</title>
+    <!-- Multiple favicon declarations for better compatibility -->
+    <link rel="icon" type="image/jpeg" href="/image/My_Link_Tree_Web_icon.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="/image/My_Link_Tree_Web_icon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="/image/Joshua_Pavia_Basco.jpg">
+    <link rel="preload" as="image" href="/image/My_Link_Tree_Web_icon.jpg">
+    <style>
+        /* Import fun, cartoonish fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&display=swap');
+
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #87CEEB 0%, #FFD700 50%, #00BFFF 100%);
+            color: #000; /* Changed to black */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 15% 25%, rgba(255, 255, 255, 0.8) 2px, transparent 2px),
+                radial-gradient(circle at 85% 35%, rgba(255, 255, 255, 0.6) 3px, transparent 3px),
+                radial-gradient(circle at 45% 75%, rgba(255, 255, 255, 0.7) 2px, transparent 2px),
+                radial-gradient(circle at 70% 15%, rgba(255, 255, 255, 0.5) 3px, transparent 3px),
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.6) 2px, transparent 2px);
+            background-size: 150px 150px;
+            z-index: -1;
+        }
+
+        
+        body::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(diamond at 30% 20%, rgba(255, 255, 255, 0.9) 3px, transparent 3px),
+                radial-gradient(diamond at 75% 60%, rgba(255, 255, 255, 0.7) 4px, transparent 4px),
+                radial-gradient(diamond at 50% 90%, rgba(255, 255, 255, 0.6) 3px, transparent 3px);
+            background-size: 200px 200px;
+            z-index: -1;
+            animation: sparkle 4s infinite alternate;
+        }
+
+        /* Custom diamond shape for Steven Universe bling */
+        @keyframes sparkle {
+            0% { opacity: 0.5; }
+            100% { opacity: 0.8; }
+        }
+
+        /* Main container with glass effect */
+        .container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+            position: relative;
+            overflow: hidden;
+            margin-top: 20px;
+            z-index: 1;
+        }
+
+        /* Glass container pseudo-element for depth */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.05));
+            z-index: -1;
+            border-radius: 25px;
+        }
+
+        /* Profile section */
+        .profile {
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+            overflow: hidden;
+            /* Glass effect for profile image */
+            background: rgba(255, 255, 255, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Use the uploaded image as profile picture */
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .profile h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            color: #000; /* Changed to black */
+        }
+
+        .profile p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 80%;
+            margin: 0 auto;
+            color: #000; /* Changed to black */
+        }
+
+        /* Glass buttons */
+        .glass-button {
+            display: block;
+            width: 100%;
+            padding: 18px 25px;
+            margin: 15px 0;
+            background: rgba(255, 255, 255, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 16px;
+            color: #000; /* Changed to black */
+            font-family: 'Quicksand', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-button:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .glass-button:active {
+            transform: translateY(1px);
+        }
+
+        /* Icon buttons container */
+        .icon-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding: 0 20px;
+        }
+
+        .icon-button {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #000; /* Changed to black */
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .icon-button:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            color: #000; /* Changed to black */
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+            
+            .profile h1 {
+                font-size: 1.8rem;
+            }
+            
+            .glass-button {
+                padding: 15px 20px;
+                font-size: 1.1rem;
+            }
+            
+            .icon-buttons {
+                padding: 0 10px;
+            }
+            
+            .icon-button {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+
+        /* Diamond shape for background elements */
+        @property --shape {
+            syntax: '<angle>';
+            inherits: false;
+            initial-value: 0deg;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-img">
+                <img src="/image/Joshua_Pavia_Basco.jpg" alt="Profile Picture">
+            </div>
+            <h1>Joshua Pavia Basco</h1>
+            <p>Welcome to my link tree! Click on the buttons below to explore my content</p>
+        </div>
+        
+        <!-- Glass buttons -->
+        <a href="#" class="glass-button" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-home"></i> My Website
+        </a>
+        <a href="https://www.instagram.com/j0shi_3?igsh=OGQ5ZDc2ODk2ZA==" class="glass-button" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a href="https://youtube.com/@joshuathevlogger123" class="glass-button" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-youtube"></i> YouTube Channel
+        </a>
+        <a href="https://www.tiktok.com/@juzwq_123?is_from_webapp=1&sender_device=pc" class="glass-button" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-tiktok"></i> TikTok
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61564452251589" class="glass-button" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook"></i> Facebook
+        </a>
+        
+        <!-- Icon buttons -->
+        <div class="icon-buttons">
+            <a href="https://www.tiktok.com/@juzwq_123?is_from_webapp=1&sender_device=pc" class="icon-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61564452251589" class="icon-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="icon-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Bascode-040612V1" class="icon-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:joshuapavaiabasco.1@proton.me?subject=Hello from your link tree&body=Hi Joshua," class="icon-button">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>Made with vibe coding | © 2025 Bascode-040612V1. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

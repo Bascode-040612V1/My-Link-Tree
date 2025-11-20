@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# Allow direct access to all static files
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Redirect root domain to /index/
+RewriteRule ^$ /index/ [L,R=301]
+
+# Allow "index" to load "index.html"
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
